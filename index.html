@@ -3,47 +3,156 @@
 
 <head>
 <meta charset="UTF-8">
-<title>Dream Closet 🌸</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>🌸 Dream Closet 🌸</title>
+
 <link rel="stylesheet" href="style.css">
+
 </head>
+
 
 <body>
 
 <div class="game">
 
+
+<header>
+
 <h1>🌸 Dream Closet 🌸</h1>
-<p class="subtitle">game</p>
+
+<p>日系少女換裝遊戲</p>
+
+</header>
 
 
-<div class="character-area">
 
-<div class="girl">
-<div class="girl-placeholder">
-🌸
-<br>
-少女角色
-</div>
+<div class="main">
 
+
+<!-- 左側選單 -->
 
 <div class="menu">
 
-<button onclick="changeItem('👗 洋裝')">👗 衣服</button>
+<button onclick="selectCategory('衣服')">
+👗<br>衣服
+</button>
 
-<button onclick="changeItem('💇 長捲髮')">💇 髮型</button>
+<button onclick="selectCategory('髮型')">
+💇<br>髮型
+</button>
 
-<button onclick="changeItem('💄 甜美妝')">💄 妝容</button>
+<button onclick="selectCategory('妝容')">
+💄<br>妝容
+</button>
 
-<button onclick="changeItem('🎀 蝴蝶結')">🎀 飾品</button>
+<button onclick="selectCategory('飾品')">
+🎀<br>飾品
+</button>
+
+<button onclick="selectCategory('背景')">
+🌸<br>背景
+</button>
+
+<button onclick="randomStyle()">
+🎲<br>隨機
+</button>
 
 </div>
 
 
-<p id="result">
+
+
+<!-- 人物區 -->
+
+<div class="character">
+
+
+<div class="girl">
+
+<div class="face">
+🌸
+</div>
+
+<p>少女角色</p>
+
+</div>
+
+
+<div id="message">
+
 請選擇想更換的造型 ✨
-</p>
+
+</div>
 
 
 </div>
+
+
+
+
+
+<!-- 右側衣櫃 -->
+
+<div class="closet">
+
+
+<h2>衣櫃</h2>
+
+
+<div class="items">
+
+
+<div onclick="changeItem('粉色洋裝')">
+👗
+<br>
+粉色洋裝
+</div>
+
+
+<div onclick="changeItem('白色洋裝')">
+🤍
+<br>
+白色洋裝
+</div>
+
+
+<div onclick="changeItem('黑色洋裝')">
+🖤
+<br>
+黑色洋裝
+</div>
+
+
+<div onclick="changeItem('蝴蝶結')">
+🎀
+<br>
+蝴蝶結
+</div>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+<footer>
+
+<button onclick="resetGame()">↻ 重置</button>
+
+<button>📷 拍照</button>
+
+<button>❤️ 收藏</button>
+
+
+</footer>
+
+
 
 </div>
 
